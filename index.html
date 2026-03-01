@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khoury Media | Revitalise your marketing</title>
+
+<!-- Typewriter Font -->
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* PAPER BACKGROUND */
+body {
+  font-family: 'Special Elite', monospace;
+  background:
+    radial-gradient(circle at 25% 25%, rgba(0,0,0,0.03) 0%, transparent 40%),
+    radial-gradient(circle at 75% 75%, rgba(0,0,0,0.03) 0%, transparent 40%),
+    repeating-linear-gradient(
+      0deg,
+      #fdfdfd,
+      #fdfdfd 2px,
+      #f8f8f8 2px,
+      #f8f8f8 4px
+    );
+  color: #111;
+  line-height: 1.8;
+}
+
+/* NAV */
+nav {
+  padding: 25px 40px;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav a {
+  text-decoration: none;
+  color: #111;
+  margin-left: 20px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* HERO */
+#hero {
+  padding: 150px 20px;
+  text-align: center;
+  position: relative;
+}
+
+/* Hand-drawn underline */
+#hero h1 {
+  font-size: 3.5rem;
+  display: inline-block;
+  position: relative;
+}
+
+#hero h1::after {
+  content: "";
+  position: absolute;
+  left: -5%;
+  bottom: -10px;
+  width: 110%;
+  height: 6px;
+  background: black;
+  transform: rotate(-1deg);
+  opacity: 0.9;
+}
+
+#hero p {
+  margin-top: 30px;
+  font-size: 1.3rem;
+}
+
+/* Sections */
+section {
+  max-width: 900px;
+  margin: auto;
+  padding: 120px 20px;
+}
+
+/* Services */
+.service {
+  margin-bottom: 60px;
+  border-left: 3px solid black;
+  padding-left: 20px;
+}
+
+.service h3 {
+  margin-bottom: 10px;
+}
+
+/* About */
+#about {
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Contact */
+#contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#contact input,
+#contact textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  font-family: 'Special Elite', monospace;
+  background: #fff;
+}
+
+#contact button {
+  padding: 12px;
+  border: 1px solid black;
+  background: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+#contact button:hover {
+  background: black;
+  color: white;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 40px;
+  border-top: 1px solid #ddd;
+  font-size: 0.9rem;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div><strong>Khoury Media</strong></div>
+  <div>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section id="hero">
+  <h1>Khoury Media</h1>
+  <p>Revitalise your marketing</p>
+</section>
+
+<section id="services">
+  <h2>Services</h2>
+
+  <div class="service">
+    <h3>Online Ads</h3>
+    <p>Google and multi-platform advertising campaigns focused on performance and measurable growth.</p>
+  </div>
+
+  <div class="service">
+    <h3>SEO Website Optimisation</h3>
+    <p>Strategic search engine optimisation to improve rankings, visibility, and long-term traffic.</p>
+  </div>
+
+  <div class="service">
+    <h3>Website Creation</h3>
+    <p>Clean, conversion-focused websites designed to represent your brand and drive results.</p>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <p>
+    Khoury Media uses intelligent marketing strategies and AI-driven optimisation to improve campaign efficiency and business performance.
+    We focus on strategic execution, data insight, and practical growth solutions for modern businesses.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <form>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea rows="5" placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 Khoury Media
+</footer>
+
+</body>
+</html>
